@@ -3344,14 +3344,14 @@ files = [
 
 [[package]]
 name = "svglib"
-version = "2.4.0"
+version = "2.6.0"
 description = "A pure-Python library for reading and converting SVG"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "svglib-2.4.0-py3-none-any.whl", hash = "sha256:0c69c9a7ce14d375f70fed2572f8db7ff4bd7e714be9e6476e392c8703bde97a"},
-    {file = "svglib-2.4.0.tar.gz", hash = "sha256:90f58628ca7e6d48b40f638ad0dab472f2994f823eb33a623c8fa28e434ce574"},
+    {file = "svglib-2.6.0-py3-none-any.whl", hash = "sha256:94efdde21adf3dd6c6782f57261e8aa58eca0a411930c712a07f9982b9ca350b"},
+    {file = "svglib-2.6.0.tar.gz", hash = "sha256:5b8cb5ccde74b19eb5879dafe26e0046a71bef64571f4665618009fdf3757a29"},
 ]
 
 [package.dependencies]
